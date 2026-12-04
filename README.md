@@ -44,7 +44,7 @@ Not used in v1: x402, Protocol-Level Tokens (contributions are in testnet CCD).
 - `docs/` — design and path-to-production notes
 - `deploy-log.txt` — the full testnet deployment and round-1 record (tooling, transaction hashes, costs)
 - `init-params.json` — the parameters the live circle was initialised with
-- A public per-circle status page is in progress and will be linked here.
+- Live circle status page: https://theweb3dan.github.io/ajora/ (source: `docs/index.html`)
 
 ## Licence
 
