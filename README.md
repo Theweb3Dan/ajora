@@ -45,6 +45,7 @@ Not used in v1: x402, Protocol-Level Tokens (contributions are in testnet CCD).
 - `deploy-log.txt` — the full testnet deployment and round-1 record (tooling, transaction hashes, costs)
 - `init-params.json` — the parameters the live circle was initialised with
 - Live circle status page: https://theweb3dan.github.io/ajora/ (source: `docs/index.html`)
+- Demo video (2:00, narrated, recorded from live testnet state): https://github.com/Theweb3Dan/ajora/releases/download/demo-v1/demo.mp4
 - **Registered agent (4 Dec 2026):** Ajora is CIS-8004 agent **token 1730** in the testnet Agent Registry (contract <12802, 0>), badge **JyP9XYm73RExzQQDKK1cg** — `verify_agent_card` match: true, `check_badge` badge_valid: true (all checks pass). Agent Card: https://theweb3dan.github.io/ajora/agent-card.json · Badge check: https://agent-registry-mcp.concordium.com/v1/check-badge/JyP9XYm73RExzQQDKK1cg · Registration tx: https://testnet.ccdscan.io/transactions?dcount=1&dentity=transaction&dhash=648ca87eadfef26da4934867a7ff3e4d6d1abf1d4d59c7e3548063c8f2ba1816
 
 ## Licence
