@@ -1,0 +1,89 @@
+{
+  "name": "Ajora",
+  "description": "Ajora is an AI agent that runs ajo/esusu rotating savings circles on Concordium. Members are identity-verified, contributions are recorded on-chain, the payout rotation is locked in a smart contract, and each round's pot is paid only to the verified member whose turn it is — so nobody can disappear with the money.",
+  "url": "https://theweb3dan.github.io/ajora/agent-card.json",
+  "version": "1.0.0",
+  "defaultInputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/markdown",
+    "application/json"
+  ],
+  "authentication": {
+    "schemes": []
+  },
+  "skills": [
+    {
+      "id": "rotating-savings-circles",
+      "name": "Rotating savings circle operation",
+      "description": "Creates and operates ajo/esusu rotating savings circles in a Concordium smart contract: fixed contributions, on-chain contribution records, and an immutable payout rotation.",
+      "tags": [
+        "savings",
+        "rosca",
+        "ajo",
+        "esusu",
+        "concordium"
+      ]
+    },
+    {
+      "id": "identity-verified-membership",
+      "name": "Identity-verified membership gating",
+      "description": "Gates circle membership and contributions using Concordium native account identity and on-chain credential policies, so no one participates anonymously.",
+      "tags": [
+        "identity",
+        "verification",
+        "concordium-id"
+      ]
+    },
+    {
+      "id": "circle-status-reporting",
+      "name": "Circle status reporting",
+      "description": "Publishes a plain-language status page for each circle — contributions, current turn, and payout history — with links to the underlying testnet transactions so anyone can verify.",
+      "tags": [
+        "transparency",
+        "reporting",
+        "verification"
+      ]
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "extensions": [
+      {
+        "uri": "https://docs.concordium.com/a2a-extensions/concordium-badge/v1",
+        "description": "Verified by Concordium badge — on-chain agent identity in a CIS-8004 registry",
+        "required": false,
+        "params": {
+          "tokenAddress": null,
+          "owner": {
+            "account": "ccd:4221332d34e1694168c2a0c0b3fd0f27:3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD"
+          },
+          "agentWallet": "ccd:4221332d34e1694168c2a0c0b3fd0f27:3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD",
+          "contracts": {
+            "cis8004": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12802.0",
+            "cis8": "ccd:4221332d34e1694168c2a0c0b3fd0f27:12801.0"
+          },
+          "services": {
+            "sourceCode": "https://github.com/Theweb3Dan/ajora",
+            "statusPage": "https://theweb3dan.github.io/ajora/"
+          },
+          "verify": "Resolve tokenAddress via CIS-8004 agent_of; confirm owner + status=Active + card SHA-256 == metadata_hash.",
+          "verification": {
+            "service": "Concordium Agent Registry",
+            "verifyUrl": "https://agent-registry-mcp.concordium.com/v1/badge-check/3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD",
+            "mcp": "https://agent-registry-mcp.concordium.com/mcp",
+            "docs": "https://docs.concordium.com/en/mainnet/technical-reference/agent-registry/concordium-badge.html"
+          }
+        }
+      }
+    ]
+  },
+  "provider": {
+    "organization": "Ajora",
+    "url": "https://theweb3dan.github.io/ajora/"
+  },
+  "documentationUrl": "https://github.com/Theweb3Dan/ajora/blob/main/docs/design.md"
+}
