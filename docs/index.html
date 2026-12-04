@@ -33,6 +33,7 @@
   .timeline{margin-top:24px;border-top:1px solid var(--line);padding-top:20px}
   .step{display:flex;gap:14px;padding:10px 0}
   .tick{flex:none;width:26px;height:26px;border-radius:50%;background:rgba(62,207,142,.14);color:var(--green);display:flex;align-items:center;justify-content:center;font-size:14px;margin-top:2px}
+  .tick.no{background:rgba(230,90,90,.14);color:#e65a5a}
   .step h3{font-size:16px;font-weight:600}
   .step p{color:var(--muted);font-size:14px}
   .step a{color:var(--gold);text-decoration:none;font-family:var(--mono);font-size:12.5px;word-break:break-all}
@@ -64,13 +65,13 @@
 
   <section class="card">
     <h2>Circle № 13237</h2>
-    <p class="sub">Smart contract &lt;13237, 0&gt; · <a href="https://testnet.ccdscan.io/contract/13237" target="_blank" rel="noopener">View the contract on CCDScan</a></p>
+    <p class="sub">Smart contract &lt;13237, 0&gt; · <a href="https://testnet.ccdscan.io/contracts?dcount=1&dentity=contract&dcontractAddressIndex=13237&dcontractAddressSubIndex=0" target="_blank" rel="noopener">View the contract on CCDScan</a></p>
 
     <div class="stats">
       <div class="stat"><div class="k">Contribution</div><div class="v">10 CCD <small>/ round</small></div></div>
       <div class="stat"><div class="k">Members</div><div class="v">1 <small>verified</small></div></div>
       <div class="stat"><div class="k">Current turn</div><div class="v">Member 1</div></div>
-      <div class="stat"><div class="k">Status</div><div class="v">Round 2 <small>open</small></div></div>
+      <div class="stat"><div class="k">Status</div><div class="v">Round 3 <small>open</small></div></div>
     </div>
 
     <div class="timeline">
@@ -79,7 +80,7 @@
         <div>
           <h3>Round 1 — contribution received</h3>
           <p>The member contributed exactly 10 CCD to the contract. The pot is held by the contract, not by any person.</p>
-          <a href="https://testnet.ccdscan.io/transaction/6d27ffe485f9443dc4c19b308f7dd9272eac6de86eaf82eaa4e5770db0033842" target="_blank" rel="noopener">tx 6d27ffe4…033842</a>
+          <a href="https://testnet.ccdscan.io/transactions?dcount=1&dentity=transaction&dhash=6d27ffe485f9443dc4c19b308f7dd9272eac6de86eaf82eaa4e5770db0033842" target="_blank" rel="noopener">tx 6d27ffe4…033842</a>
         </div>
       </div>
       <div class="step">
@@ -87,13 +88,37 @@
         <div>
           <h3>Round 1 — payout sent</h3>
           <p>The contract paid the full 10 CCD pot to the member whose turn it was. The recipient is read from contract state — it cannot be chosen, changed or redirected by anyone.</p>
-          <a href="https://testnet.ccdscan.io/transaction/14b56562d1017937694f9b3484ebe2473a161c1a6187a6fa60abd49249a48368" target="_blank" rel="noopener">tx 14b56562…48368</a>
+          <a href="https://testnet.ccdscan.io/transactions?dcount=1&dentity=transaction&dhash=14b56562d1017937694f9b3484ebe2473a161c1a6187a6fa60abd49249a48368" target="_blank" rel="noopener">tx 14b56562…48368</a>
+        </div>
+      </div>
+      <div class="step">
+        <div class="tick no">✕</div>
+        <div>
+          <h3>Round 2 — wrong amount rejected</h3>
+          <p>A contribution of 5 CCD — half the required amount — was rejected by the contract itself. No contribution was recorded and no money moved. There is no organiser to persuade; the rule enforces itself.</p>
+          <a href="https://testnet.ccdscan.io/transactions?dcount=1&dentity=transaction&dhash=2176a0f7826b30bd3305fad4120ada4a3c96de090aeced725478b896b9a8ab65" target="_blank" rel="noopener">tx 2176a0f7…8ab65 (rejected)</a>
+        </div>
+      </div>
+      <div class="step">
+        <div class="tick">✓</div>
+        <div>
+          <h3>Round 2 — contribution received</h3>
+          <p>The member contributed the correct 10 CCD, recorded on-chain against the member's verified identity.</p>
+          <a href="https://testnet.ccdscan.io/transactions?dcount=1&dentity=transaction&dhash=ad65e95116147d9841f96eb78255b738b3eddf508ccc95b073b32c08cf0e8887" target="_blank" rel="noopener">tx ad65e951…8887</a>
+        </div>
+      </div>
+      <div class="step">
+        <div class="tick">✓</div>
+        <div>
+          <h3>Round 2 — payout sent</h3>
+          <p>The contract paid the full 10 CCD pot to the member whose turn it was — the second completed round.</p>
+          <a href="https://testnet.ccdscan.io/transactions?dcount=1&dentity=transaction&dhash=c9a615dffa9f36ffc96ab49d3b9c8357b122a1d3be97e6deadcb45d0e7c4a28b" target="_blank" rel="noopener">tx c9a615df…4a28b</a>
         </div>
       </div>
       <div class="step">
         <div class="tick">→</div>
         <div>
-          <h3>Round 2 — open</h3>
+          <h3>Round 3 — open</h3>
           <p>Contribution flags reset on-chain after the payout. The rotation continues from state, exactly as locked at creation.</p>
         </div>
       </div>
@@ -122,7 +147,7 @@
       </div>
     </div>
     <div class="verify">
-      <a class="btn solid" href="https://testnet.ccdscan.io/contract/13237" target="_blank" rel="noopener">Verify on CCDScan</a>
+      <a class="btn solid" href="https://testnet.ccdscan.io/contracts?dcount=1&dentity=contract&dcontractAddressIndex=13237&dcontractAddressSubIndex=0" target="_blank" rel="noopener">Verify on CCDScan</a>
       <a class="btn" href="https://github.com/Theweb3Dan/ajora" target="_blank" rel="noopener">Source code on GitHub</a>
       <a class="btn" href="https://github.com/Theweb3Dan/ajora/blob/main/docs/design.md" target="_blank" rel="noopener">Design document</a>
     </div>
@@ -139,7 +164,7 @@
     <div class="verify">
       <a class="btn solid" href="https://agent-registry-mcp.concordium.com/v1/check-badge/JyP9XYm73RExzQQDKK1cg" target="_blank" rel="noopener">Check the badge</a>
       <a class="btn" href="https://theweb3dan.github.io/ajora/agent-card.json" target="_blank" rel="noopener">Agent Card (JSON)</a>
-      <a class="btn" href="https://testnet.ccdscan.io/transaction/648ca87eadfef26da4934867a7ff3e4d6d1abf1d4d59c7e3548063c8f2ba1816" target="_blank" rel="noopener">Registration transaction</a>
+      <a class="btn" href="https://testnet.ccdscan.io/transactions?dcount=1&dentity=transaction&dhash=648ca87eadfef26da4934867a7ff3e4d6d1abf1d4d59c7e3548063c8f2ba1816" target="_blank" rel="noopener">Registration transaction</a>
     </div>
   </section>
 

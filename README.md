@@ -17,10 +17,10 @@ Built for the **Concordium Trusted Agents Hackathon** (Encode Club), running on 
 
 **Live on Concordium testnet** (deployed 4 Dec 2026). The design is documented in [docs/design.md](docs/design.md).
 
-- Contract: **<13237, 0>** — [view on CCDScan (testnet)](https://testnet.ccdscan.io/contract/13237)
+- Contract: **<13237, 0>** — [view on CCDScan (testnet)](https://testnet.ccdscan.io/contracts?dcount=1&dentity=contract&dcontractAddressIndex=13237&dcontractAddressSubIndex=0)
 - Module reference: `b57e813749c1806c202280906ff52514f7f369188cf0af8d51bf9f7735479603`
 - Circle terms: 10 CCD per round; the v1 demonstration circle has one member (the operator's own verified account) — a multi-member circle uses the identical code path.
-- Round 1, completed on-chain: [contribution — 10 CCD into the pot](https://testnet.ccdscan.io/transaction/6d27ffe485f9443dc4c19b308f7dd9272eac6de86eaf82eaa4e5770db0033842) → [payout — 10 CCD from the contract to the member whose turn it was](https://testnet.ccdscan.io/transaction/14b56562d1017937694f9b3484ebe2473a161c1a6187a6fa60abd49249a48368)
+- Round 1, completed on-chain: [contribution — 10 CCD into the pot](https://testnet.ccdscan.io/transactions?dcount=1&dentity=transaction&dhash=6d27ffe485f9443dc4c19b308f7dd9272eac6de86eaf82eaa4e5770db0033842) → [payout — 10 CCD from the contract to the member whose turn it was](https://testnet.ccdscan.io/transactions?dcount=1&dentity=transaction&dhash=14b56562d1017937694f9b3484ebe2473a161c1a6187a6fa60abd49249a48368)
 - Full deployment record: [deploy-log.txt](deploy-log.txt)
 
 ## How it works
@@ -45,7 +45,7 @@ Not used in v1: x402, Protocol-Level Tokens (contributions are in testnet CCD).
 - `deploy-log.txt` — the full testnet deployment and round-1 record (tooling, transaction hashes, costs)
 - `init-params.json` — the parameters the live circle was initialised with
 - Live circle status page: https://theweb3dan.github.io/ajora/ (source: `docs/index.html`)
-- **Registered agent (4 Dec 2026):** Ajora is CIS-8004 agent **token 1730** in the testnet Agent Registry (contract <12802, 0>), badge **JyP9XYm73RExzQQDKK1cg** — `verify_agent_card` match: true, `check_badge` badge_valid: true (all checks pass). Agent Card: https://theweb3dan.github.io/ajora/agent-card.json · Badge check: https://agent-registry-mcp.concordium.com/v1/check-badge/JyP9XYm73RExzQQDKK1cg · Registration tx: https://testnet.ccdscan.io/transaction/648ca87eadfef26da4934867a7ff3e4d6d1abf1d4d59c7e3548063c8f2ba1816
+- **Registered agent (4 Dec 2026):** Ajora is CIS-8004 agent **token 1730** in the testnet Agent Registry (contract <12802, 0>), badge **JyP9XYm73RExzQQDKK1cg** — `verify_agent_card` match: true, `check_badge` badge_valid: true (all checks pass). Agent Card: https://theweb3dan.github.io/ajora/agent-card.json · Badge check: https://agent-registry-mcp.concordium.com/v1/check-badge/JyP9XYm73RExzQQDKK1cg · Registration tx: https://testnet.ccdscan.io/transactions?dcount=1&dentity=transaction&dhash=648ca87eadfef26da4934867a7ff3e4d6d1abf1d4d59c7e3548063c8f2ba1816
 
 ## Licence
 
