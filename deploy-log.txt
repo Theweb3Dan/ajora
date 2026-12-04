@@ -1,0 +1,145 @@
+Balance:                20000.000000 CCD
+Nonce:                  1
+Enter encryption password: 
+Loaded the following account from the testnet chain:
+- 3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD 'ajora'.
+All signing keys have been encrypted with the password used for this import.
+Note that accounts are not transferable between different chains, e.g., from testnet to mainnet or vice-versa.
+
+Adding account 3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD with name(s) 'ajora'.
+Creating directory '/home/hatch/workspace/tools/cc-config/accounts/3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD'.
+[92mCreated key directory.
+[0mWriting file '/home/hatch/workspace/tools/cc-config/accounts/names.map'.
+[92mAdded name mapping: 'ajora' --> '3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD'.
+[0m[93mWarning: Importing account without a secret encryption key provided. This account will not support encrypted transfers.
+[0m[92mThe keys were successfully written to disk.
+[0m=== MODULE DEPLOY 2026-12-04T07:57:55Z ===
+[93mWarning: The module does not have embedded build information.
+         It will likely not be possible to match this module to source code.
+[0mProceed [yN]: +JLa+YLa5yWxsL2VRvK5KLObPxhp34QJ
+Transaction cancelled.
+=== MODULE DEPLOY retry 2026-12-04T07:57:58Z ===
+[93mWarning: The module does not have embedded build information.
+         It will likely not be possible to match this module to source code.
+[0mProceed [yN]: y
+Using default energy amount of 62753 NRG.
+Deploy the module '/home/hatch/workspace/ajora/contract/concordium-out/module.wasm.v1'.
+Allowing up to 62753 NRG to be spent as transaction fee.
+Confirm [yN]: +JLa+YLa5yWxsL2VRvK5KLObPxhp34QJ
+Transaction cancelled.
+=== MODULE DEPLOY retry2 2026-12-04T07:58:01Z ===
+[93mWarning: The module does not have embedded build information.
+         It will likely not be possible to match this module to source code.
+[0mProceed [yN]: y
+Using default energy amount of 62753 NRG.
+Deploy the module '/home/hatch/workspace/ajora/contract/concordium-out/module.wasm.v1'.
+Allowing up to 62753 NRG to be spent as transaction fee.
+Confirm [yN]: y
+Deploying module...
+Enter password for credential with index 0 and signing key with index 0: 
+ Will send signed transaction to node.
+[92mTransaction '47987349c056c79da40b11001fe6d44b2e1664523a64f5d333b9696184f66316' sent to the node.
+[0mWaiting for the transaction to be committed and finalized.
+You may skip this step by interrupting the command using Ctrl-C (pass flag '--no-wait' to do this by default).
+The transaction will still get processed and may be queried using
+  'concordium-client transaction status 47987349c056c79da40b11001fe6d44b2e1664523a64f5d333b9696184f66316'.
+[08:58:02] Waiting for the transaction to be committed.....
+Transaction is committed into block 0a551161993046d84e7eee8756ea21564521ae88185ecfae90fc62e0c80d7bad with status "success" and cost 522.645928 CCD (62752 NRG).
+[08:58:07] Waiting for the transaction to be finalized....
+Transaction is finalized into block 0a551161993046d84e7eee8756ea21564521ae88185ecfae90fc62e0c80d7bad with status "success" and cost 522.645928 CCD (62752 NRG).
+[08:58:12] Transaction finalized.
+[92mModule successfully deployed with reference: 'b57e813749c1806c202280906ff52514f7f369188cf0af8d51bf9f7735479603'.
+[0m=== CONTRACT INIT 2026-12-04T07:58:24Z ===
+Initialize contract 'ajora' from module 'b57e813749c1806c202280906ff52514f7f369188cf0af8d51bf9f7735479603' with JSON parameters from '/home/hatch/workspace/ajora/init-params.json'. Sending 0.000000 CCD.
+Allowing up to 300000 NRG to be spent as transaction fee.
+Transaction expires on Fri,  4 Dec 2026 08:08:25 UTC.
+Confirm [yN]: y
+Enter password for credential with index 0 and signing key with index 0: 
+ Will send signed transaction to node.
+[92mTransaction '61523c94de35dca75879510f850772791eb4724cf5cc60c979fdbfc18b7bb607' sent to the node.
+[0mWaiting for the transaction to be committed and finalized.
+You may skip this step by interrupting the command using Ctrl-C (pass flag '--no-wait' to do this by default).
+The transaction will still get processed and may be queried using
+  'concordium-client transaction status 61523c94de35dca75879510f850772791eb4724cf5cc60c979fdbfc18b7bb607'.
+[08:58:26] Waiting for the transaction to be committed.....
+Transaction is committed into block e6abde8eb0cce67e812095ac2d14fba69437e0076358ef5c5f0fd1b19b62d8b0 with status "success" and cost 8.337083 CCD (1001 NRG).
+[08:58:32] Waiting for the transaction to be finalized...
+Transaction is finalized into block e6abde8eb0cce67e812095ac2d14fba69437e0076358ef5c5f0fd1b19b62d8b0 with status "success" and cost 8.337083 CCD (1001 NRG).
+[08:58:33] Transaction finalized.
+[92mContract successfully initialized with address: {"index":13237,"subindex":0}
+[0m
+=== VIEW BEFORE 2026-12-04T07:58:38Z ===
+[92mInvocation resulted in success:
+ - Energy used: 418 NRG 
+ - Return value:
+      {
+          "contributed": [
+              false
+          ],
+          "contribution_amount": "10000000",
+          "members": [
+              "3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD"
+          ],
+          "operator": "3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD",
+          "paused": false,
+          "recipient": "3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD",
+          "turn": 0
+      }
+ .
+[0m=== CONTRIBUTE 2026-12-04T07:58:40Z ===
+=== CONTRIBUTE TX STATUS ===
+Transaction is finalized into block 9d80f9187156ca5eed9f42316ee8bdbd9c3ed7071c18127b9b8e47cffe0adece with status "success" and cost 6.229908 CCD (748 NRG).
+sent message to function '"ajora.contribute"' with parameter (raw): '' and 10.000000 CCD from account '3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD' to contract '<13237, 0>'
+No contract events were emitted.
+[92mInvocation resulted in success:
+ - Energy used: 418 NRG 
+ - Return value:
+      {
+          "contributed": [
+              true
+          ],
+          "contribution_amount": "10000000",
+          "members": [
+              "3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD"
+          ],
+          "operator": "3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD",
+          "paused": false,
+          "recipient": "3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD",
+          "turn": 0
+      }
+ .
+[0m=== PAYOUT 2026-12-04T08:04:18Z ===
+Update contract 'ajora' using the function 'payout' with no parameters. Sending 0.000000 CCD.
+Allowing up to 100000 NRG to be spent as transaction fee.
+Transaction expires on Fri,  4 Dec 2026 08:14:19 UTC.
+Confirm [yN]: y
+Enter password for credential with index 0 and signing key with index 0: 
+ Will send signed transaction to node.
+[92mTransaction '14b56562d1017937694f9b3484ebe2473a161c1a6187a6fa60abd49249a48368' sent to the node.
+[0m=== PAYOUT TX STATUS ===
+Transaction is finalized into block 4b0eb5c1f7cfe1329d828ef1e7e57d66174506504c2f2064278aa9852280e047 with status "success" and cost 8.695219 CCD (1044 NRG).
+interrupted '<13237, 0>'.
+No contract events were emitted.
+    transferred 10.000000 CCD from contract '<13237, 0>' to account '3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD'
+resumed '<13237, 0>' after an interruption that succeeded.
+sent message to function '"ajora.payout"' with parameter (raw): '' and 0.000000 CCD from account '3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD' to contract '<13237, 0>'
+No contract events were emitted.
+[92mInvocation resulted in success:
+ - Energy used: 418 NRG 
+ - Return value:
+      {
+          "contributed": [
+              false
+          ],
+          "contribution_amount": "10000000",
+          "members": [
+              "3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD"
+          ],
+          "operator": "3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD",
+          "paused": false,
+          "recipient": "3wuCctNJT13zrN6jvoVa9Vw5d5RkSPRCgzTAbjCofoXtRRivtD",
+          "turn": 0
+      }
+ .
+[0mBalance:                19454.091862 CCD
+Nonce:                  5

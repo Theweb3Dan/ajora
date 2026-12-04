@@ -1,0 +1,5 @@
+target/
+concordium-out/
+*.wasm.v1
+.env
+keys/
